@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>CashMyStuff-UG V3 Super App - AI Ads</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,sans-serif;background:#f6f5f1;color:#0e0e0e;line-height:1.5}
+header{background:#000;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:10}
+.logo{height:36px;width:36px;border-radius:10px;background:#ff6a00;display:grid;place-items:center;font-weight:900;color:#000}
+.hero{padding:22px 16px}
+.card{background:#fff;border:1px solid #e9e6dd;border-radius:20px;padding:18px;box-shadow:0 8px 32px rgba(0,0,0,.08)}
+h1{font-size:clamp(22px,6vw,36px);line-height:1;letter-spacing:-.02em;font-weight:800}
+h1 span{color:#ff6a00}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:#000;color:#fff}
+.grid2{display:grid;gap:12px}
+@media(min-width:700px){.grid2{grid-template-columns:1.1fr .9fr}}
+input,select{width:100%;height:48px;border-radius:12px;border:1px solid #e9e6dd;padding:0 14px;font-size:15px}
+button{cursor:pointer}
+.btn{height:52px;border-radius:14px;border:0;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px}
+.btn-black{background:#000;color:#fff}
+.btn-orange{background:#ff6a00;color:#000}
+.btn-green{background:#00c950;color:#000}
+.ads{columns:1;gap:12px;padding:16px}
+@media(min-width:600px){.ads{columns:2}}
+@media(min-width:1000px){.ads{columns:3}}
+.ad{break-inside:avoid;margin-bottom:12px;border-radius:18px;overflow:hidden;border:1px solid #e9e6dd;background:#fff}
+.ad-top{height:160px;display:grid;place-items:center;font-size:56px;position:relative}
+.badge{position:absolute;top:8px;left:8px;background:#ff6a00;color:#000;font-size:10px;font-weight:900;padding:4px 8px;border-radius:999px}
+.ad-body{padding:12px}
+.price{font-weight:900;font-size:16px}
+.meta{font-size:12px;opacity:.7;margin-top:4px}
+.actions{display:flex;gap:8px;margin-top:10px}
+.actions a,.actions button{flex:1;height:38px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:13px;text-decoration:none}
+.wa{background:#00c950;color:#000}
+.call{background:#000;color:#fff}
+.ai-box{background:#000;color:#fff;border-radius:16px;padding:12px;margin-top:12px}
+.wave{display:flex;gap:3px;align-items:end;height:28px;margin-top:8px}
+.wave div{width:4px;background:#fff;border-radius:999px;animation:grow .6s infinite alternate}
+@keyframes grow{from{height:6px}to{height:24px}}
+</style>
+</head>
+<body>
+<header><div class="logo">C</div><div><div style="font-weight:900">CashMyStuff-UG <span style="color:#ff6a00">Ads</span></div><div style="font-size:10px;opacity:.6;letter-spacing:.18em">SUPER APP V3 • AI</div></div><span style="margin-left:auto;font-size:11px;opacity:.7">● 1,284 online • Kasangati</span></header>
+<div class="hero grid2">
+<div class="card">
+<div class="pill">● AI Video Generator Live</div>
+<h1 style="margin-top:12px">Post Ad in 30 Seconds <br><span>AI Makes Video For You</span></h1>
+<p style="margin-top:10px;font-size:14px;opacity:.7">Upload any photo of L-Sofa, TV Stand or Fridge in Kasangati. AI writes script, adds English female voice, price tags & posts as TikTok-style ad.</p>
+<div style="margin-top:16px;padding:14px;border:2px dashed #e9e6dd;border-radius:14px;background:#f1f0eb">📸 Drag & drop photo here - AI will auto-enhance + add price pop • 9:16 video • Female voice</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px"><input placeholder="Title e.g. L-Sofa 3-seater 300k" id="t"><input placeholder="Price UGX e.g. 300000" id="p"><select><option>Kasangati</option><option>Kampala</option><option>Kololo</option></select><select><option>Furniture</option><option>Electronics</option><option>Phones</option></select></div>
+<button class="btn btn-black" style="width:100%;margin-top:14px" onclick="post()">▶ Generate AI Video Ad + Post - 2k UGX Free today</button>
+<div class="ai-box"><div style="font-size:11px;opacity:.6;letter-spacing:.12em">AI STUDIO LIVE</div><div id="aiSteps" style="margin-top:8px;font-size:13px;line-height:1.6">1. Analyzing image composition...<br>2. Writing script: "For sale! Quality L-Sofa only 300k in Kasangati!"<br>3. Generating female English voice (Luganda accent)...<br>4. Creating video with price tags...</div><div class="wave"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div>
+</div>
+<div class="card" style="background:#000;color:#fff">
+<div style="display:flex;justify-content:space-between;font-size:12px"><span>● LIVE PREVIEW • 9:16 TikTok Style</span><span style="background:#ff6a00;color:#000;padding:2px 8px;border-radius:999px;font-weight:800">HD</span></div>
+<div style="margin-top:12px;background:linear-gradient(135deg,#ff6a00,#1a1a1a);border-radius:16px;aspect-ratio:9/12;display:grid;place-items:center;position:relative;overflow:hidden"><div style="font-size:84px">🛋️</div><div style="position:absolute;bottom:90px;left:12px;right:12px"><div style="background:#ff6a00;color:#000;font-weight:900;padding:8px 14px;border-radius:999px;display:inline-block">UGX 300,000 • negotiable</div><div style="margin-top:10px;background:rgba(255,255,255,.9);color:#000;border-radius:12px;padding:10px"><div style="font-weight:800">L-Sofa 3-Seater - Quality Fabric, Strong</div><div style="font-size:11px;opacity:.6">Kasangati • Used - Good • Furniture</div></div></div><div style="position:absolute;bottom:12px;left:12px;right:12px;display:flex;gap:8px"><div style="flex:1;background:rgba(0,0,0,.6);border-radius:999px;height:34px;display:flex;align-items:center;padding:0 10px;gap:3px"><div style="width:3px;height:12px;background:#fff;border-radius:999px"></div><div style="width:3px;height:18px;background:#fff;border-radius:999px"></div><div style="width:3px;height:10px;background:#fff;border-radius:999px"></div> AI Voice: Amina • EN-UG</div><div style="height:34px;width:34px;background:#fff;color:#000;border-radius:999px;display:grid;place-items:center">▶</div></div></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px"><div style="background:#111;border:1px solid #222;border-radius:12px;padding:10px"><div style="font-size:10px;opacity:.6">AVG VIEWS</div><div style="font-size:20px;font-weight:900">1.2k</div><div style="font-size:10px;color:#00c950">+34% with video</div></div><div style="background:#111;border:1px solid #222;border-radius:12px;padding:10px"><div style="font-size:10px;opacity:.6">LEAD TIME</div><div style="font-size:20px;font-weight:900">4min</div><div style="font-size:10px;opacity:.6">WhatsApp first</div></div><div style="background:#111;border:1px solid #222;border-radius:12px;padding:10px"><div style="font-size:10px;opacity:.6">BOOST ROI</div><div style="font-size:20px;font-weight:900">7.3x</div><div style="font-size:10px;color:#00c950">5k → 36k sale</div></div></div>
+</div>
+</div>
+<div style="padding:0 16px"><div style="display:flex;gap:8px;overflow:auto;padding-bottom:8px"><span style="background:#000;color:#fff;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;white-space:nowrap">All</span><span style="background:#fff;border:1px solid #e9e6dd;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px">Video Ads</span><span style="background:#fff;border:1px solid #e9e6dd;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px">Boosted</span><span style="background:#ff6a00;color:#000;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px">Furniture</span><span style="background:#fff;border:1px solid #e9e6dd;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px">Electronics</span></div></div>
+<div class="ads" id="feed">
+<div class="ad"><div class="ad-top" style="background:linear-gradient(135deg,#ff6a00,#ff2e7e)"><span class="badge">★ SUPER BOOSTED</span>🛋️<div style="position:absolute;bottom:8px;left:8px;background:rgba(0,0,0,.7);color:#fff;font-size:10px;padding:4px 8px;border-radius:999px">AI VOICE • 300k</div></div><div class="ad-body"><div style="font-weight:800">L-Sofa 3-Seater - Quality Fabric</div><div class="meta">📍 Kasangati • 2h ago • 👁️ 234</div><div class="actions"><a class="wa" href="#">WhatsApp</a><a class="call" href="#">Call</a></div></div></div>
+<div class="ad"><div class="ad-top" style="background:linear-gradient(135deg,#0e0e0e,#3a3a3a)">📺</div><div class="ad-body"><div style="font-weight:800">Modern TV Stand + Coffee Table</div><div class="meta">📍 Kasangati • 5h ago • 👁️ 189</div><div class="actions"><a class="wa" href="#">WhatsApp</a><a class="call" href="#">Call</a></div></div></div>
+<div class="ad"><div class="ad-top" style="background:linear-gradient(135deg,#5b5bff,#a855f7)"><span class="badge" style="background:#00c950">BOOSTED • TOP</span>📱</div><div class="ad-body"><div style="font-weight:800">iPhone 13 128GB - Boxed</div><div class="meta">📍 Kololo • 30m ago • 👁️ 892</div><div class="actions"><a class="wa" href="#">WhatsApp</a><a class="call" href="#">Call</a></div></div></div>
+<div class="ad"><div class="ad-top" style="background:linear-gradient(135deg,#00c950,#0a5c2f)">❄️</div><div class="ad-body"><div style="font-weight:800">Fridge 250L - Samsung Silver</div><div class="meta">📍 Kasangati • 1d ago • 👁️ 412</div><div class="actions"><a class="wa" href="#">WhatsApp</a><a class="call" href="#">Call</a></div></div></div>
+<div class="ad"><div class="ad-top" style="background:linear-gradient(135deg,#ffcc00,#ff6a00)">🚗</div><div class="ad-body"><div style="font-weight:800">Toyota Premio 2008 - Clean</div><div class="meta">📍 Nansana • 1h ago • 👁️ 1203</div><div class="actions"><a class="wa" href="#">WhatsApp</a><a class="call" href="#">Call</a></div></div></div>
+<div class="ad"><div class="ad-top" style="background:linear-gradient(135deg,#00d4ff,#0050ff)">🧊</div><div class="ad-body"><div style="font-weight:800">Deep Freezer 300L - Hisense</div><div class="meta">📍 Kasangati • 7h ago • 👁️ 210</div><div class="actions"><a class="wa" href="#">WhatsApp</a><a class="call" href="#">Call</a></div></div></div>
+</div>
+<footer style="padding:18px;text-align:center;font-size:11px;opacity:.6;border-top:1px solid #e9e6dd;margin-top:12px">© CashMyStuff-UG Ads • Super App V3 • Built for Uganda • MTN MoMo • Airtel Money • TikTok-style AI • Kasangati • Kampala • AI Female Voice: EN-UG</footer>
+<script>
+function post(){
+ const title=document.getElementById('t').value||'L-Sofa 3-Seater - Quality Fabric';
+ const price=document.getElementById('p').value||'300000';
+ const feed=document.getElementById('feed');
+ const div=document.createElement('div');
+ div.className='ad';
+ div.innerHTML='<div class="ad-top" style="background:linear-gradient(135deg,#0e0e0e,#ff6a00)">🛋️<div style="position:absolute;bottom:8px;left:8px;background:rgba(0,0,0,.7);color:#fff;font-size:10px;padding:4px 8px;border-radius:999px">AI VOICE • '+price+'</div></div><div class="ad-body"><div style="font-weight:800">'+title+'</div><div class="meta">📍 Kasangati • Just now • 👁️ 3</div><div class="actions"><a class="wa" href="#">WhatsApp</a><a class="call" href="#">Call</a></div></div>';
+ feed.prepend(div);
+ alert('Posted! AI video ad live - '+title);
+}
+</script>
+</body>
+                                                                                                                                                                                                                                                                                                       </html>
+                                                                                                                                                                                                                                                                                                       
